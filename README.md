@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0383-ransom-note) |
 | [0434-number-of-segments-in-a-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0434-number-of-segments-in-a-string) |
@@ -150,5 +151,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [3794-reverse-string-prefix](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3794-reverse-string-prefix) |
 <!---LeetCode Topics End-->
