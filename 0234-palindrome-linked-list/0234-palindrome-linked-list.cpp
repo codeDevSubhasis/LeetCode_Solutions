@@ -1,0 +1,33 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    bool isPalindrome(ListNode* head) {
+        vector<int> ans;
+        ListNode* temp = head;
+        while(temp != NULL){
+            int data = temp->val;
+            ans.push_back(data);
+            temp = temp->next;
+        }
+        int st = 0;
+        int end = ans.size() -1;
+
+        while(st<end){
+            if(ans[st] != ans[end]){
+                return false;
+            }
+            st++;
+            end--;
+        }
+        return true;
+    }
+};
