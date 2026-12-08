@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [0942-di-string-match](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [0989-add-to-array-form-of-integer](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1512-number-of-good-pairs](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1672-richest-customer-wealth) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [0492-construct-the-rectangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0492-construct-the-rectangle) |
 | [0976-largest-perimeter-triangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [0989-add-to-array-form-of-integer](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1323-maximum-69-number](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1512-number-of-good-pairs) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
