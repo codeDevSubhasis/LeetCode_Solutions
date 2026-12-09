@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0383-ransom-note) |
+| [0415-add-strings](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [0520-detect-capital](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0520-detect-capital) |
 | [0942-di-string-match](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0942-di-string-match) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0492-construct-the-rectangle) |
 | [0976-largest-perimeter-triangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0989-add-to-array-form-of-integer) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0415-add-strings) |
 | [0566-reshape-the-matrix](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0566-reshape-the-matrix) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
