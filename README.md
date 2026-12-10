@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0217-contains-duplicate) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0492-construct-the-rectangle) |
