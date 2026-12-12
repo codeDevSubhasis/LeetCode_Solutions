@@ -195,14 +195,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0938-range-sum-of-bst](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0938-range-sum-of-bst](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0938-range-sum-of-bst](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0938-range-sum-of-bst) |
 ## Counting Sort
 |  |
 | ------- |
@@ -223,4 +226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
