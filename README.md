@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2540-minimum-common-value) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3842-toggle-light-bulbs](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3019-number-of-changing-keys](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3019-number-of-changing-keys) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3794-reverse-string-prefix](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3794-reverse-string-prefix) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2351-first-letter-to-appear-twice](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/codeDevSubhasis/LeetCode_Solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Matrix
 |  |
 | ------- |
